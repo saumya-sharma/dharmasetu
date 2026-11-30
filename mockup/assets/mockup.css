@@ -607,7 +607,7 @@ html.noscroll{overflow:hidden}
 .gi:hover img{transform:scale(1.05)}
 .gi figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(20,12,8,.74));color:#FFF8EE;font-size:12.5px;display:flex;flex-direction:column;gap:2px}
 .gi figcaption b{font:600 15px var(--f-head)}
-.gi.g1{grid-column:span 2;aspect-ratio:16/10}
+.gi.g1,.gi.g6{grid-column:span 2;aspect-ratio:16/10}
 @media (min-width:860px){
  .gal{grid-template-columns:repeat(6,1fr);gap:16px}
  .gi{aspect-ratio:4/3}.gi.g1{grid-column:span 3;grid-row:span 2;aspect-ratio:auto;min-height:420px}
