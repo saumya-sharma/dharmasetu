@@ -1,1 +1,1 @@
-DharmaSetu design mockup (static, noindex). Not the production site. Open index.html. ?dir=a or ?dir=b picks the visual direction.
+Design mockup (static, noindex). Not the production site. Rename the brand in assets/brand.js (one line). Direction A is default; ?dir=b shows the alternative.
